@@ -44,7 +44,7 @@ func main() {
 
 func readInput() ([]string, error) {
 	// Read the input file and return the lines
-	file, err := os.Open("day1input.txt")
+	file, err := os.Open("day1/input.txt")
 	if err != nil {
 		return nil, err
 	}
